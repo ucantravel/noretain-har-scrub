@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+*.scrubbed.*
+*.env.scrubbed
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+OPENCODE_BUILD_HAR_SCRUB_CLI_PROMPT.md
