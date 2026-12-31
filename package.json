@@ -7,10 +7,10 @@
   "homepage": "https://noretain.com/tools/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/noretain/noretain-har-scrub.git"
+    "url": "git+https://github.com/ucantravel/noretain-har-scrub.git"
   },
   "bugs": {
-    "url": "https://github.com/noretain/noretain-har-scrub/issues"
+    "url": "https://github.com/ucantravel/noretain-har-scrub/issues"
   },
   "type": "module",
   "engines": {
